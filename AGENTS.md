@@ -1,6 +1,6 @@
 # Gemeinsamer Arbeitsstandard
 
-Version: 1.1-alpha · Stand: 17.11.2026
+Version: 1.1-alpha · Stand: 18.12.2026
 
 Dieses Repository pflegt die gemeinsame Arbeitsweise. Der Standard ist hier
 beauftragt; sein Einsatz in anderen Projekten und Oberflächen braucht einen
@@ -37,6 +37,13 @@ eigenen Lade- und Verhaltensnachweis. Er aktiviert keinen weiteren Agenten.
 - Nutze zusätzliche Reviewer nur für eine konkrete Prüflücke im Rahmen der
   geltenden Aufrufregeln. PPAO bleibt gemäß
   [PPAO-DEC-001](08-ppao/README.md) ohne Produktivaktivierung.
+
+## E-Mail-Versand im Auftrag des Nutzers
+
+- Sofern der Nutzer keine abweichende Anweisung gibt, die von ihm bestätigte persönliche E-Mail-Adresse als tatsächlichen CC-Empfänger (nicht nur im Nachrichtentext) eintragen. Sind mehrere Adressen bekannt und die gewünschte unklar, vor dem Versand klären.
+- Vor der autorisierten Übermittlung Empfänger, CC, Betreff und Inhalt prüfen. Nach dem Versand den tatsächlichen Eintrag in „Gesendete Elemente“ oder einen gleichwertigen technischen Beleg öffnen und Empfänger, CC, Versandzeit sowie Nicht-Entwurfsstatus prüfen.
+- Dem Nutzer den Versandstatus und, sofern verfügbar, einen direkten Link zur gespeicherten Nachricht mitteilen. Einen technischen Versandnachweis ausdrücklich von der Zustellung beim Empfänger und beim CC-Empfänger unterscheiden. Fehlt der Versandnachweis oder ist das Ergebnis unklar, dies melden, nicht als Erfolg darstellen und nicht unkontrolliert erneut senden.
+- Private E-Mail-Adressen gehören in den vertraulichen Nutzer- bzw. Projektkontext, nicht in dieses allgemeine Repository.
 
 ## Am Ergebnis prüfen
 
