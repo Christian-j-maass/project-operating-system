@@ -1,6 +1,6 @@
 # Gemeinsamer Arbeitsstandard
 
-Version: 1.1-alpha · Stand: 18.12.2026
+Version: 1.1-alpha · Stand: 28.12.2026
 
 Dieses Repository pflegt die gemeinsame Arbeitsweise. Der Standard ist hier
 beauftragt; sein Einsatz in anderen Projekten und Oberflächen braucht einen
@@ -44,6 +44,13 @@ eigenen Lade- und Verhaltensnachweis. Er aktiviert keinen weiteren Agenten.
 - Vor der autorisierten Übermittlung Empfänger, CC, Betreff und Inhalt prüfen. Nach dem Versand den tatsächlichen Eintrag in „Gesendete Elemente“ oder einen gleichwertigen technischen Beleg öffnen und Empfänger, CC, Versandzeit sowie Nicht-Entwurfsstatus prüfen.
 - Dem Nutzer den Versandstatus und, sofern verfügbar, einen direkten Link zur gespeicherten Nachricht mitteilen. Einen technischen Versandnachweis ausdrücklich von der Zustellung beim Empfänger und beim CC-Empfänger unterscheiden. Fehlt der Versandnachweis oder ist das Ergebnis unklar, dies melden, nicht als Erfolg darstellen und nicht unkontrolliert erneut senden.
 - Private E-Mail-Adressen gehören in den vertraulichen Nutzer- bzw. Projektkontext, nicht in dieses allgemeine Repository.
+
+## Links und tatsächlicher Empfängerzugriff
+
+- Prüfe vor Ausgabe soweit technisch möglich den konkreten Link, das Ziel und die passende Version; verwende die kanonische direkte URL aus der Quelle statt erratener Pfade. Suchtreffer, Domain, HTTP-Status oder Connector-/API-Erfolg allein belegen nicht, dass die bezeichnete Seite, Datei oder das Angebot in der Empfängerumgebung nutzbar ist.
+- Unterscheide bei wichtigen Links öffentlichen Zugriff, authentifizierten Zugriff (z. B. privates Repository, freigegebene Datei), Login/Paywall, Fehler und nicht verifizierten Zugriff. Melde tatsächliche Einschränkungen klar, nicht als pauschale KI-Sperre. Bei 404 u. a. Zielpfad, Version, Authentifizierung und Berechtigung ergebnisoffen prüfen; keinen Zugriff im Nutzerbrowser behaupten, wenn er nicht getestet wurde.
+- Bei gesperrtem oder ungewissem Zugriff nach Möglichkeit eine tatsächlich verfügbare, autorisierte Alternative anbieten: direkter privater Download/Ansicht, zulässige Kopie im freigegebenen Ablagebereich, kurze Zugangsanleitung oder erreichbare Primärquelle. Vertrauliche Inhalte nicht ohne Freigabe öffentlich machen; keine Zugangsrechte, Freigaben oder Kontoeinstellungen ändern. Ein heutiger Test garantiert keine spätere Verfügbarkeit.
+- Bei Linklisten keine ungeprüften Links als verifiziert ausgeben. Bei wesentlichen Lieferständen die konkrete Prüfung und verbleibende Grenze kurz nennen; Routineantworten nicht mit Prüfprotokollen überladen. Gilt projektübergreifend gemäß [POS-DEC-002](03-decision-management/POS-DEC-002-LINK-ACCESSIBILITY.md).
 
 ## Am Ergebnis prüfen
 
