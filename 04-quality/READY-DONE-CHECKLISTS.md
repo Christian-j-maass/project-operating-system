@@ -32,7 +32,7 @@ Ein Arbeitspaket ist abgeschlossen, wenn:
 - [ ] Entscheidungen, Änderungen und neue Erkenntnisse dokumentiert wurden
 - [ ] betroffene Backlog-, Risiko- und Statusinformationen aktualisiert wurden
 - [ ] das Ergebnis auffindbar und versioniert abgelegt ist
-- [ ] wesentliche Links auf das bezeichnete Ziel und die richtige Version geprüft sind; Empfängerzugriff, Login-/Berechtigungsgrenzen und nicht geprüfte Links sind ehrlich gekennzeichnet, bei Bedarf ist eine zulässige Alternative angeboten ([POS-DEC-002](../03-decision-management/POS-DEC-002-LINK-ACCESSIBILITY.md))
+- [ ] wesentliche Links auf das bezeichnete Ziel und die richtige Version geprüft sind; Empfängerzugriff, Login-/Berechtigungsgrenzen und nicht geprüfte Links sind ehrlich gekennzeichnet, bei Bedarf ist eine zulässige Alternative angeboten und Nutzer-Weblinks sind als vollständige, einzeln kopierfähige URLs verfügbar ([POS-DEC-002](../03-decision-management/POS-DEC-002-LINK-ACCESSIBILITY.md))
 - [ ] der Lieferstand für den Product Owner verständlich zusammengefasst wurde
 - [ ] Folgeaufgaben ausdrücklich erfasst wurden
 
