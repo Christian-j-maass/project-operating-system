@@ -1,6 +1,6 @@
 # Definition of Ready und Definition of Done
 
-Version: 1.1-alpha · aktualisiert am 17.11.2026
+Version: 1.1-alpha · aktualisiert am 28.12.2026
 
 Gemeinsamer Einstieg: [AGENTS.md](../AGENTS.md).
 Diese Checklisten werden proportional zum Auftrag verwendet. Eine Routinekorrektur
@@ -32,6 +32,7 @@ Ein Arbeitspaket ist abgeschlossen, wenn:
 - [ ] Entscheidungen, Änderungen und neue Erkenntnisse dokumentiert wurden
 - [ ] betroffene Backlog-, Risiko- und Statusinformationen aktualisiert wurden
 - [ ] das Ergebnis auffindbar und versioniert abgelegt ist
+- [ ] wesentliche Links auf das bezeichnete Ziel und die richtige Version geprüft sind; Empfängerzugriff, Login-/Berechtigungsgrenzen und nicht geprüfte Links sind ehrlich gekennzeichnet, bei Bedarf ist eine zulässige Alternative angeboten ([POS-DEC-002](../03-decision-management/POS-DEC-002-LINK-ACCESSIBILITY.md))
 - [ ] der Lieferstand für den Product Owner verständlich zusammengefasst wurde
 - [ ] Folgeaufgaben ausdrücklich erfasst wurden
 
