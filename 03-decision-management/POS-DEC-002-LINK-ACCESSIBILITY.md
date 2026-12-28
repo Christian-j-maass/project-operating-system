@@ -18,3 +18,7 @@
 | Ersetzt / ersetzt durch | Ergänzt POS-DEC-001; keine bisherige Entscheidung ersetzt. |
 
 Primärquellenbeispiel zur Fehlersuche: [GitHub REST API – Troubleshooting](https://docs.github.com/en/rest/using-the-rest-api/troubleshooting-the-rest-api). GitHub beschreibt dort 404 anstelle 403 bei fehlender Authentifizierung für private Ressourcen. Diese Tatsache beweist nicht automatisch die Ursache jedes 404 in einem Nutzerbrowser.
+
+## Ergänzung vom 28.12.2026: Kopierfähigkeit
+
+Der Product Owner hat ausdrücklich ergänzt, dass Nutzer-Weblinks auch als vollständige kopierfähige URLs bereitgestellt werden sollen, nicht ausschließlich als beschriftete Hyperlinks. Bei mehreren Links jede URL einzeln und beschriftet ausgeben, etwa als Text-/Codeblock oder Kopierfunktion. Erfolgsmerkmal: Die URL lässt sich ohne Auswahl eines Hyperlink-Menüs kopieren und in einen anderen Browser einfügen. Die tatsächliche Nutzung auf dem Nutzergerät bleibt gesondert zu prüfen. Keine vertraulichen Zugangstoken offenlegen.
