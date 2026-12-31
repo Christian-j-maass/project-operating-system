@@ -45,6 +45,14 @@ eigenen Lade- und Verhaltensnachweis. Er aktiviert keinen weiteren Agenten.
 - Dem Nutzer den Versandstatus und, sofern verfügbar, einen direkten Link zur gespeicherten Nachricht mitteilen. Einen technischen Versandnachweis ausdrücklich von der Zustellung beim Empfänger und beim CC-Empfänger unterscheiden. Fehlt der Versandnachweis oder ist das Ergebnis unklar, dies melden, nicht als Erfolg darstellen und nicht unkontrolliert erneut senden.
 - Private E-Mail-Adressen gehören in den vertraulichen Nutzer- bzw. Projektkontext, nicht in dieses allgemeine Repository.
 
+## Gemeinsame Erinnerungen und Morning Briefing
+
+- Für menschliche Wiedervorlagen, offene To-dos, Fristen, Rückfragen und Termin-Erinnerungen ist die freigegebene gemeinsame Liste in Apple Erinnerungen (iOS) die führende Quelle, unabhängig davon, mit welcher KI der Auftrag vereinbart wurde. Erfasse neue offene Punkte zeitnah mit aussagekräftigem Titel, Fälligkeit bzw. Wiedervorlage (lokale Zeitzone), Quelle und nötigem Kontext.
+- Gleiche auch frühere offene Erinnerungen aus zugänglichen Chats, bisherigen Aufgabenlisten und reinen Erinnerungssystemen mit der gemeinsamen Liste ab. Keine Duplikate anlegen, erledigte oder bewusst pausierte Punkte nicht ungeprüft wieder öffnen. Bei unklarer Fälligkeit, Erledigung oder bereits erfolgter Übernahme den Status offen ausweisen statt zu raten.
+- Lies vor einem Morning Briefing den verfügbaren aktuellen Stand der gemeinsamen Liste, unabhängig von der eintragenden KI. Priorisiere überfällige, heute fällige und bevorstehende Punkte sowie notwendige Entscheidungen und blockierte Aufgaben. Benenne Datenalter und fehlenden Zugriff; keine Erledigung oder vollständige Übersicht vortäuschen.
+- Automatisierte Recherchen, Preiswächter und sonstige Hintergrundläufe sind keine bloßen Erinnerungen. Bewahre ihre bestehenden Zeitpläne; übernimm daraus entstehende menschliche Handlungspunkte in die gemeinsame Liste. Deaktiviere reine alte Erinnerungen erst nach belegter Übernahme, damit kein Termin verloren geht.
+- Unterscheide angeforderten Schreibauftrag, tatsächlichen iOS-Eintrag, bestätigte Fälligkeit und Sichtbarkeit für andere KIs. Testbetrieb bleibt vom Produktivbetrieb getrennt; die gemeinsame produktive Liste erst nach belegtem Lesen, Schreiben, Ändern und Erledigen nutzen. Bei fehlendem Zugriff oder fehlender Bestätigung offen melden und einen autorisierten, nachvollziehbaren Übergangsweg nutzen. Keine vertraulichen Aufgabendetails in öffentliche Repositories oder Testlisten schreiben.
+
 ## Links und tatsächlicher Empfängerzugriff
 
 - Prüfe vor Ausgabe soweit technisch möglich den konkreten Link, das Ziel und die passende Version; verwende die kanonische direkte URL aus der Quelle statt erratener Pfade. Suchtreffer, Domain, HTTP-Status oder Connector-/API-Erfolg allein belegen nicht, dass die bezeichnete Seite, Datei oder das Angebot in der Empfängerumgebung nutzbar ist.
